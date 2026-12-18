@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 24" width="44" height="24" role="presentation" aria-hidden="true">
+<rect x=".5" y=".5" width="43" height="23" rx="5" fill="#04060b" stroke="#2b6b82"/>
+<path d="M7 8v8" stroke="#ffb000" stroke-width="2" stroke-linecap="round"/>
+<text x="25.5" y="16.4" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="1" fill="#6ee7ff">05</text>
+</svg>

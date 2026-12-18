@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 16" width="1000" height="16" role="presentation" aria-hidden="true">
+<defs>
+<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#2b6b82" stop-opacity="0"/><stop offset=".12" stop-color="#2b6b82"/><stop offset=".88" stop-color="#2b6b82"/><stop offset="1" stop-color="#2b6b82" stop-opacity="0"/></linearGradient>
+<linearGradient id="p" x1="0" x2="1"><stop offset="0" stop-color="#6ee7ff" stop-opacity="0"/><stop offset="1" stop-color="#6ee7ff"/></linearGradient>
+</defs>
+<style>
+.p{animation:run 7s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes run{0%{transform:translateX(60px);opacity:0}10%,90%{opacity:1}100%{transform:translateX(820px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect y="7.5" width="1000" height="1" fill="url(#l)"/>
+<rect class="p" y="7" width="120" height="2" rx="1" fill="url(#p)"/>
+<path d="M500 3l5 5-5 5-5-5z" fill="#04060b" stroke="#6ee7ff" stroke-width="1.2"/>
+</svg>
