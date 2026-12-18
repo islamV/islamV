@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Islam Abdelkarim, Senior Backend Engineer. Distributed systems, payment infrastructure, high-scale APIs. Giza, Egypt." />
+<img src="assets/hero.svg" width="100%" alt="Islam Abdelkarim, Senior Backend Engineer. System design, software architecture, real-time systems. Giza, Egypt." />
 
 <p>
-  <b>Senior Backend Engineer</b> · Distributed systems · Payment infrastructure · High-throughput APIs<br>
+  <b>Senior Backend Engineer</b> · System design · Software architecture · Real-time systems<br>
   <sub>Giza, Egypt · Open to senior backend roles</sub>
 </p>
 
@@ -20,17 +20,18 @@
 
 <h2><img src="assets/idx-01.svg" height="22" align="absmiddle" alt="" />&nbsp; Profile</h2>
 
-I design and ship backend systems where correctness and throughput both matter: payment platforms, live auctions, and ISP billing. Most of my work is event-driven microservices and multi-tenant SaaS, with APIs tuned for sub-100 ms responses.
+I design and build backend systems end to end, from the architecture on the whiteboard to the code in production. I have shipped many projects across payments, live auctions, ISP billing, and ERP, and my focus is system design, software architecture, and real-time systems.
 
 <h2><img src="assets/idx-02.svg" height="22" align="absmiddle" alt="" />&nbsp; Capabilities</h2>
 
 | Domain | What I build |
 | :-- | :-- |
-| **Architecture** | Microservices and service decomposition, multi-tenant SaaS design |
+| **System design** | Turning requirements into a working design: data modeling, API design, scaling and failure trade-offs |
+| **Architecture** | Service boundaries, multi-tenant SaaS, and microservices where they fit the problem |
+| **Real time** | WebSocket systems, live updates, and real-time data processing |
 | **Events & async** | Event-driven workflows, queues, async job pipelines |
 | **Performance** | High-throughput APIs optimized against sub-100 ms targets |
 | **Payments** | Payment orchestration, webhook reconciliation, distributed transactions |
-| **Real time** | WebSocket systems and real-time data processing |
 
 | Layer | Stack |
 | :-- | :-- |
@@ -40,6 +41,8 @@ I design and ship backend systems where correctness and throughput both matter: 
 | **Infrastructure** | `Docker` `AWS` |
 
 <h2><img src="assets/idx-03.svg" height="22" align="absmiddle" alt="" />&nbsp; Systems</h2>
+
+A few of the systems I have designed and built. More are in my [repositories](https://github.com/islamV?tab=repositories).
 
 <table>
   <tr>
@@ -107,7 +110,7 @@ I design and ship backend systems where correctness and throughput both matter: 
 
 <h2><img src="assets/idx-06.svg" height="22" align="absmiddle" alt="" />&nbsp; Contact</h2>
 
-Open to senior backend roles in distributed systems engineering, fintech and payment infrastructure, and high-scale SaaS platforms.
+Open to senior backend roles in system design and architecture, real-time systems, fintech and payment infrastructure, and high-scale SaaS platforms.
 
 [Email](mailto:islamabdelkarimpro@gmail.com) · [LinkedIn](https://linkedin.com/in/islamV) · [GitHub](https://github.com/islamV) · [WhatsApp](https://wa.me/201102305188)
 

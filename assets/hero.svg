@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 344" width="1000" height="344" role="img" aria-labelledby="t d">
 <title id="t">Islam Abdelkarim</title>
-<desc id="d">Senior Backend Engineer. Distributed systems, payment infrastructure, high-scale APIs. Giza, Egypt.</desc>
+<desc id="d">Senior Backend Engineer. System design, software architecture, real-time systems. Giza, Egypt.</desc>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04060b"/><stop offset="1" stop-color="#0a1322"/></linearGradient>
 <radialGradient id="halo" cx="815" cy="172" r="300" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6ee7ff" stop-opacity=".16"/><stop offset="1" stop-color="#6ee7ff" stop-opacity="0"/></radialGradient>
@@ -56,7 +56,7 @@ text{font-family:ui-monospace,'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,C
 <path d="M40 226h56" stroke="#6ee7ff" stroke-width="2"/>
 <path d="M104 226H610" stroke="#16233a"/>
 <text class="role" x="40" y="255">SENIOR BACKEND ENGINEER</text>
-<text class="sub" x="40" y="277">DISTRIBUTED SYSTEMS <tspan fill="#2b6b82">/</tspan> PAYMENT INFRASTRUCTURE <tspan fill="#2b6b82">/</tspan> HIGH-SCALE APIS</text>
+<text class="sub" x="40" y="277">SYSTEM DESIGN <tspan fill="#2b6b82">/</tspan> SOFTWARE ARCHITECTURE <tspan fill="#2b6b82">/</tspan> REAL-TIME SYSTEMS</text>
 <g transform="translate(815,172)">
 <g class="globe" transform="rotate(-16)">
 <circle r="92" stroke-width="1.2" opacity=".9"/>
