@@ -35,10 +35,10 @@ I design and build backend systems end to end, from the architecture on the whit
 
 | Layer | Stack |
 | :-- | :-- |
-| **Languages & frameworks** | `PHP` `Laravel` `Java` `Spring` |
-| **Data** | `MySQL` `PostgreSQL` `Redis` |
+| **Languages & frameworks** | `PHP` `Laravel` `Java` `Spring` `Rust` |
+| **Data & search** | `MySQL` `PostgreSQL` `Redis` `Elasticsearch` |
 | **Messaging** | `Kafka` |
-| **Infrastructure** | `Docker` `AWS` |
+| **Infrastructure** | `Docker` `AWS` `Google Cloud` |
 
 <h2><img src="assets/idx-03.svg" height="22" align="absmiddle" alt="" />&nbsp; Systems</h2>
 
