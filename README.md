@@ -95,14 +95,7 @@ A few of the systems I have designed and built. More are in my [repositories](ht
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/islamV/islamV/output/cards/0-profile-details.svg" width="66%" alt="GitHub profile details and contributions over the last year" />
-<img src="https://raw.githubusercontent.com/islamV/islamV/output/cards/3-stats.svg" width="32%" alt="GitHub statistics" />
-
-<img src="https://raw.githubusercontent.com/islamV/islamV/output/cards/2-most-commit-language.svg" width="32.6%" alt="Most committed languages" />
-<img src="https://raw.githubusercontent.com/islamV/islamV/output/cards/1-repos-per-language.svg" width="32.6%" alt="Repositories per language" />
-<img src="https://raw.githubusercontent.com/islamV/islamV/output/cards/4-productive-time.svg" width="32.6%" alt="Commits by hour of day" />
-
-<img src="https://raw.githubusercontent.com/islamV/islamV/output/snake.svg" width="100%" alt="Animated snake travelling across the contribution graph" />
+<img src="https://raw.githubusercontent.com/islamV/islamV/output/telemetry.svg" width="100%" alt="GitHub telemetry: contributions over the last year, statistics, top languages, commits by hour of day, and a snake travelling across the contribution graph." />
 
 </div>
 

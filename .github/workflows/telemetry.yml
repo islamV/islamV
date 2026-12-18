@@ -52,8 +52,15 @@ jobs:
           outputs: |
             dist/snake.svg?color_snake=#ffb000&color_dots=#161f2e,#123448,#1c6079,#2f9fbf,#6ee7ff
 
-      - name: Re-skin stat cards
-        run: .github/scripts/theme-cards.sh profile-summary-card-output/github_dark dist/cards
+      - name: Compose telemetry panel
+        env:
+          USER_NAME: ${{ github.repository_owner }}
+        run: |
+          python3 .github/scripts/build_telemetry.py \
+            --cards profile-summary-card-output/github_dark \
+            --snake dist/snake.svg \
+            --user "$USER_NAME" \
+            --out dist/telemetry.svg
 
       - name: Check generated files
         run: |
@@ -61,6 +68,7 @@ jobs:
           # Colours without a leading "#" are invalid CSS and render as black.
           grep -q -- '--cs:#ffb000' dist/snake.svg
           grep -q -- '--c4:#6ee7ff' dist/snake.svg
+          test -s dist/telemetry.svg
           find dist -type f -name '*.svg' -printf '%8s  %p\n'
 
       - name: Publish to output branch
