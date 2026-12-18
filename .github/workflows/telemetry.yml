@@ -1,0 +1,70 @@
+name: Telemetry
+
+# Generates the contribution snake and the GitHub stat cards shown in the
+# README, then publishes them to the `output` branch. Nothing is committed
+# to the default branch, so its history stays human-only.
+
+on:
+  schedule:
+    - cron: "17 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - .github/workflows/telemetry.yml
+      - .github/scripts/**
+  pull_request:
+    paths:
+      - .github/workflows/telemetry.yml
+      - .github/scripts/**
+
+permissions:
+  contents: read
+
+concurrency:
+  group: telemetry-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # publish to the `output` branch
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+
+      - name: Generate stat cards
+        uses: vn7n24fzkq/github-profile-summary-cards@7022eb6bd48de38b092f54110a8ff8185f2ac4a1 # release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          UTC_OFFSET: 3
+          AUTO_PUSH: false
+
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=ffb000&color_dots=161f2e,123448,1c6079,2f9fbf,6ee7ff
+
+      - name: Re-skin stat cards
+        run: .github/scripts/theme-cards.sh profile-summary-card-output/github_dark dist/cards
+
+      - name: Check generated files
+        run: |
+          test -s dist/snake.svg
+          find dist -type f -name '*.svg' -printf '%8s  %p\n'
+
+      - name: Publish to output branch
+        if: github.event_name != 'pull_request'
+        uses: crazy-max/ghaction-github-pages@c0d7ff0487ee0415efb7f32dab10ea880330b1dd # v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

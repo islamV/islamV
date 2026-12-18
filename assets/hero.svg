@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 344" width="1000" height="344" role="img" aria-labelledby="t d">
+<title id="t">Islam Abdelkarim</title>
+<desc id="d">Senior Backend Engineer. System design, software architecture, real-time systems. Giza, Egypt.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04060b"/><stop offset="1" stop-color="#0a1322"/></linearGradient>
+<radialGradient id="halo" cx="815" cy="172" r="300" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6ee7ff" stop-opacity=".16"/><stop offset="1" stop-color="#6ee7ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="fade" cx="815" cy="172" r="560" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></radialGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6ee7ff" stop-opacity="0"/><stop offset="1" stop-color="#6ee7ff" stop-opacity=".05"/></linearGradient>
+<linearGradient id="nm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bdeeff"/></linearGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r=".9" fill="#6ee7ff" opacity=".28"/></pattern>
+<mask id="mk"><rect width="1000" height="344" fill="url(#fade)"/></mask>
+<clipPath id="clip"><rect width="1000" height="344" rx="16"/></clipPath>
+</defs>
+<style>
+text{font-family:ui-monospace,'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.micro{font-size:10.5px;letter-spacing:2px;fill:#7f93ad}
+.role{font-size:15px;font-weight:600;letter-spacing:3.2px;fill:#6ee7ff}
+.sub{font-size:11px;letter-spacing:1.6px;fill:#7f93ad}
+.amber{fill:#ffb000}
+.globe *{fill:none;stroke:#6ee7ff;vector-effect:non-scaling-stroke}
+.m{stroke-width:.9;opacity:.55;transform-box:fill-box;transform-origin:center;animation:spin 9s cubic-bezier(.364,0,.636,1) infinite alternate}
+@keyframes spin{from{transform:scaleX(1)}to{transform:scaleX(-1)}}
+.o1{animation:orbit 16s linear infinite}
+.o2{animation:orbit 23s linear infinite reverse}
+.o1.rev{animation-direction:reverse}
+.o2.rev{animation-direction:normal}
+@keyframes orbit{to{transform:rotate(360deg)}}
+.blink{animation:blink 2.4s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.4s ease-out infinite}
+@keyframes ping{from{transform:scale(1);opacity:.7}to{transform:scale(3.2);opacity:0}}
+.scanl{animation:scan 9s linear infinite}
+@keyframes scan{from{transform:translateY(-90px)}to{transform:translateY(344px)}}
+.rise{animation:rise 1.2s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1000" height="344" fill="url(#bg)"/>
+<rect width="1000" height="344" fill="url(#dots)" mask="url(#mk)"/>
+<rect width="1000" height="344" fill="url(#halo)"/>
+<rect class="scanl" width="1000" height="90" fill="url(#scan)"/>
+</g>
+<rect x=".5" y=".5" width="999" height="343" rx="15.5" fill="none" stroke="#16233a"/>
+<path d="M14 28V14h14M972 14h14v14M986 316v14h-14M28 330h-14v-14" fill="none" stroke="#6ee7ff" stroke-width="1.5" opacity=".8"/>
+<text class="micro" x="40" y="48">ISLAMV <tspan fill="#2b6b82">//</tspan> PROFILE.SYS</text>
+<g transform="translate(960,44)">
+<circle class="ping" cx="-3" r="3" fill="#ffb000"/>
+<circle class="blink" cx="-3" r="3" fill="#ffb000"/>
+<text class="micro amber" x="-16" y="4" text-anchor="end">OPEN TO SENIOR ROLES</text>
+</g>
+<g class="rise" fill="url(#nm)">
+<path d="M50.1 138L45.1 138L45.1 97.5L50.1 97.5L50.1 138M105.5 126.3Q105.5 123.9 105.2 122.6Q104.8 121.3 103.5 120.6Q102.2 120 99.5 119.8Q96.8 119.6 92 119.5L77.4 119.3Q72 119.2 68.7 118.6Q65.4 118 63.7 116.8Q62 115.5 61.4 113.4Q60.9 111.3 60.9 108.2Q60.9 104.7 61.6 102.5Q62.4 100.2 64.5 99Q66.5 97.7 70.2 97.2Q74 96.7 79.9 96.7L91.2 96.7Q96.6 96.7 100.2 97Q103.8 97.3 105.9 98.6Q108 99.8 108.9 102.4Q109.8 105 109.8 109.6L104.7 109.6Q104.7 106.1 104.1 104.3Q103.4 102.5 101.8 101.8Q100.3 101.1 97.7 101.1Q95.1 101 91.2 101L80.2 101Q75.5 101 72.6 101.2Q69.8 101.4 68.3 102.1Q66.9 102.7 66.4 104.2Q65.9 105.6 65.9 108.2Q65.9 110.3 66.3 111.6Q66.6 112.9 67.8 113.5Q69 114.2 71.5 114.5Q74 114.7 78.3 114.8L94.1 115Q99.6 115.1 102.9 115.6Q106.2 116.2 107.9 117.5Q109.5 118.7 110 120.9Q110.6 123 110.6 126.3Q110.6 129.9 109.9 132.3Q109.2 134.7 107.3 136.1Q105.4 137.6 101.7 138.2Q98.1 138.8 92.2 138.8L79.8 138.8Q74.4 138.8 70.8 138.4Q67.1 137.9 64.9 136.5Q62.8 135 61.8 132.2Q60.9 129.3 60.9 124.6L65.9 124.6Q65.9 128.3 66.5 130.3Q67.1 132.4 68.6 133.2Q70.2 134.1 72.9 134.3Q75.6 134.5 79.8 134.5L91.9 134.5Q96.6 134.5 99.4 134.2Q102.1 133.9 103.4 133Q104.8 132.1 105.1 130.5Q105.5 128.9 105.5 126.3M158.2 138L121 138L121 97.5L126.1 97.5L126.1 133.8L158.2 133.8L158.2 138M169.6 138L163.7 138L187.3 97.5L194.1 97.5L217.7 138L211.8 138L206.7 128.7L174.7 128.7L169.6 138M190.7 100.9L177.2 124.5L204.2 124.5L190.7 100.9M231.8 138L226.7 138L226.7 97.5L234.3 97.5L258.8 130.5L282.9 97.5L290.4 97.5L290.4 138L285.4 138L285.4 102.1L261.2 135.3L256.6 135.3L231.8 102.1"/>
+<path d="M47.6 200L41.7 200L65.3 159.5L72.1 159.5L95.7 200L89.8 200L84.7 190.7L52.7 190.7L47.6 200M68.7 162.9L55.2 186.5L82.2 186.5L68.7 162.9M134.6 200L104.6 200L104.6 159.5L136.9 159.5Q141.5 159.5 144.4 160.4Q147.3 161.2 148.7 163.4Q150.2 165.6 150.2 169.5Q150.2 173.1 148.5 175.5Q146.8 177.8 143.4 178.1Q147.9 178.5 149.9 181.3Q151.8 184 151.8 188.2Q151.8 191.8 151 194.1Q150.2 196.4 148.2 197.7Q146.3 199 142.9 199.5Q139.6 200 134.6 200M109.7 163.7L109.7 176.4L133.3 176.4Q137.3 176.4 140 176.1Q142.6 175.8 143.8 174.4Q145.1 172.9 145.1 169.5Q145.1 166.9 144.3 165.6Q143.6 164.4 141.8 164.1Q140 163.7 136.9 163.7L109.7 163.7M109.7 180.6L109.7 195.8L134.6 195.8Q138.2 195.8 140.6 195.6Q143 195.4 144.3 194.7Q145.7 194 146.2 192.4Q146.8 190.9 146.8 188.2Q146.8 185.4 145.7 183.8Q144.7 182.3 142.8 181.6Q141 180.9 138.5 180.8Q136.1 180.6 133.3 180.6L109.7 180.6M192.6 200L162.6 200L162.6 159.5L192.6 159.5Q198.5 159.5 202.4 160.2Q206.2 160.9 208.3 163Q210.5 165 211.3 168.9Q212.2 172.8 212.2 179.2L212.2 180.3Q212.2 186.5 211.3 190.4Q210.5 194.3 208.3 196.3Q206.2 198.4 202.4 199.2Q198.5 200 192.6 200M167.6 163.9L167.6 195.6L192.6 195.6Q197.3 195.6 200.2 195.2Q203.1 194.7 204.6 193.2Q206.1 191.7 206.6 188.6Q207.1 185.6 207.1 180.3L207.1 179.2Q207.1 174.8 206.8 172Q206.5 169.2 205.6 167.5Q204.8 165.9 203.2 165.1Q201.5 164.3 199 164.1Q196.4 163.9 192.6 163.9L167.6 163.9M263.3 200L222.8 200L222.8 159.5L262.6 159.5L262.6 163.7L227.9 163.7L227.9 177.2L261.1 177.2L261.1 181.4L227.9 181.4L227.9 195.8L263.3 195.8L263.3 200M309.3 200L272.2 200L272.2 159.5L277.3 159.5L277.3 195.8L309.3 195.8L309.3 200M323.3 200L318.2 200L318.2 159.5L323.3 159.5L323.3 177.2L330 177.2L356.2 159.5L363.8 159.5L335.1 179.3L364.6 200L357.1 200L330.1 181.4L323.3 181.4L323.3 200M376.1 200L370.2 200L393.8 159.5L400.6 159.5L424.2 200L418.3 200L413.2 190.7L381.2 190.7L376.1 200M397.2 162.9L383.7 186.5L410.7 186.5L397.2 162.9M433.2 200L433.2 159.5L460.3 159.5Q466.2 159.5 469.9 160Q473.5 160.6 475.4 161.8Q477.2 163.1 477.9 165.4Q478.6 167.6 478.6 171L478.6 172.1Q478.6 175.3 477.8 177.5Q477 179.8 474.9 181.2Q472.8 182.7 468.6 183.2L477.4 200L472.3 200L463.7 183.6Q463.2 183.6 462.6 183.6Q462 183.6 461.4 183.6L438.3 183.6L438.3 200L433.2 200M438.3 163.9L438.3 179.2L460.6 179.2Q465.2 179.2 467.8 178.9Q470.4 178.6 471.6 177.9Q472.8 177.1 473.1 175.7Q473.5 174.3 473.5 172.1L473.5 171Q473.5 168.5 473 167.1Q472.5 165.6 471.1 165Q469.7 164.3 466.9 164.1Q464 163.9 459.3 163.9L438.3 163.9M495.3 200L490.3 200L490.3 159.5L495.3 159.5L495.3 200M512.8 200L507.7 200L507.7 159.5L515.3 159.5L539.8 192.5L563.9 159.5L571.4 159.5L571.4 200L566.4 200L566.4 164.1L542.2 197.3L537.6 197.3L512.8 164.1"/>
+</g>
+<path d="M40 226h56" stroke="#6ee7ff" stroke-width="2"/>
+<path d="M104 226H610" stroke="#16233a"/>
+<text class="role" x="40" y="255">SENIOR BACKEND ENGINEER</text>
+<text class="sub" x="40" y="277">SYSTEM DESIGN <tspan fill="#2b6b82">/</tspan> SOFTWARE ARCHITECTURE <tspan fill="#2b6b82">/</tspan> REAL-TIME SYSTEMS</text>
+<g transform="translate(815,172)">
+<g class="globe" transform="rotate(-16)">
+<circle r="92" stroke-width="1.2" opacity=".9"/>
+<g stroke-width=".8" opacity=".38"><path d="M-56.6 72.5H56.6"/><path d="M-82 41.8H82.0"/><path d="M-92 0.0H92.0"/><path d="M-82 -41.8H82.0"/><path d="M-56.6 -72.5H56.6"/></g>
+<circle class="m" r="92" style="animation-delay:0.0s"/><circle class="m" r="92" style="animation-delay:-1.5s"/><circle class="m" r="92" style="animation-delay:-3.0s"/><circle class="m" r="92" style="animation-delay:-4.5s"/><circle class="m" r="92" style="animation-delay:-6.0s"/><circle class="m" r="92" style="animation-delay:-7.5s"/>
+</g>
+<g transform="rotate(-24) scale(1,.3)">
+<circle r="142" fill="none" stroke="#2b6b82" stroke-width="1" stroke-dasharray="2 7" vector-effect="non-scaling-stroke"/>
+<g class="o1"><g transform="translate(142,0)"><g class="o1 rev"><circle r="4.2" fill="#ffb000" transform="scale(1,3.3333)"/></g></g></g>
+</g>
+<g transform="rotate(32) scale(1,.2)">
+<circle r="122" fill="none" stroke="#2b6b82" stroke-width="1" opacity=".7" vector-effect="non-scaling-stroke"/>
+<g class="o2"><g transform="translate(122,0)"><g class="o2 rev"><circle r="3.2" fill="#6ee7ff" transform="scale(1,5)"/></g></g></g>
+</g>
+</g>
+<path d="M40 322v7M50 322v4M60 322v4M70 322v4M80 322v4M90 322v4M100 322v4M110 322v4M120 322v4M130 322v4M140 322v7M150 322v4M160 322v4M170 322v4M180 322v4M190 322v4M200 322v4M210 322v4M220 322v4M230 322v4M240 322v7M250 322v4M260 322v4M270 322v4M280 322v4M290 322v4M300 322v4M310 322v4M320 322v4M330 322v4M340 322v7M350 322v4M360 322v4M370 322v4M380 322v4M390 322v4M400 322v4M410 322v4M420 322v4M430 322v4M440 322v7M450 322v4M460 322v4M470 322v4M480 322v4M490 322v4M500 322v4M510 322v4M520 322v4M530 322v4M540 322v7M550 322v4M560 322v4M570 322v4M580 322v4M590 322v4M600 322v4M610 322v4M620 322v4M630 322v4M640 322v7M650 322v4M660 322v4M670 322v4M680 322v4M690 322v4M700 322v4M710 322v4M720 322v4M730 322v4M740 322v7M750 322v4M760 322v4M770 322v4M780 322v4M790 322v4M800 322v4M810 322v4M820 322v4M830 322v4M840 322v7M850 322v4M860 322v4M870 322v4M880 322v4M890 322v4M900 322v4M910 322v4M920 322v4M930 322v4M940 322v7M950 322v4M960 322v4" stroke="#2b6b82" stroke-width="1" opacity=".7"/>
+<text class="micro" x="40" y="314">NODE GIZA.EG <tspan fill="#2b6b82">·</tspan> 30.01N 31.21E</text>
+<text class="micro" x="960" y="314" text-anchor="end">REL 2070.1</text>
+</svg>
