@@ -37,7 +37,7 @@ I design and build backend systems end to end, from the architecture on the whit
 | :-- | :-- |
 | **Languages & frameworks** | `PHP` `Laravel` `Java` `Spring` `Rust` |
 | **Data & search** | `MySQL` `PostgreSQL` `Redis` `Elasticsearch` |
-| **Messaging** | `Kafka` |
+| **Messaging** | `Kafka` `RabbitMQ` |
 | **Infrastructure** | `Docker` `AWS` `Google Cloud` |
 
 <h2><img src="assets/idx-03.svg" height="22" align="absmiddle" alt="" />&nbsp; Systems</h2>
