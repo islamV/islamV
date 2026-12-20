@@ -10,7 +10,7 @@
 <p>
   <a href="https://islam-abdelkarim.vercel.app"><img src="assets/link-portfolio.svg" height="38" alt="Portfolio" /></a>
   <a href="mailto:islamabdelkarimpro@gmail.com"><img src="assets/link-email.svg" height="38" alt="Email" /></a>
-  <a href="https://linkedin.com/in/islamV"><img src="assets/link-linkedin.svg" height="38" alt="LinkedIn" /></a>
+  <a href="https://eg.linkedin.com/in/islam-abdelkarem/"><img src="assets/link-linkedin.svg" height="38" alt="LinkedIn" /></a>
   <a href="https://github.com/islamV?tab=repositories"><img src="assets/link-github.svg" height="38" alt="GitHub repositories" /></a>
   <a href="https://wa.me/201102305188"><img src="assets/link-whatsapp.svg" height="38" alt="WhatsApp" /></a>
 </p>
@@ -112,6 +112,6 @@ A few of the systems I have designed and built. The full list, with details, is 
 
 Open to senior backend roles in system design and architecture, real-time systems, fintech and payment infrastructure, and high-scale SaaS platforms.
 
-[Portfolio](https://islam-abdelkarim.vercel.app) · [Email](mailto:islamabdelkarimpro@gmail.com) · [LinkedIn](https://linkedin.com/in/islamV) · [GitHub](https://github.com/islamV) · [WhatsApp](https://wa.me/201102305188) · [Résumé](https://islam-abdelkarim.vercel.app/resume/Islam_Abdelkarim_CV.pdf)
+[Portfolio](https://islam-abdelkarim.vercel.app) · [Email](mailto:islamabdelkarimpro@gmail.com) · [LinkedIn](https://eg.linkedin.com/in/islam-abdelkarem/) ([العربية](https://eg.linkedin.com/in/islam-abdelkarem/ar)) · [GitHub](https://github.com/islamV) · [WhatsApp](https://wa.me/201102305188) · [Résumé](https://islam-abdelkarim.vercel.app/resume/Islam_Abdelkarim_CV.pdf)
 
 <img src="assets/footer.svg" width="100%" alt="Let's build something that scales. Open to senior backend roles." />
