@@ -42,7 +42,7 @@ I design and build backend systems end to end, from the architecture on the whit
 
 <h2><img src="assets/idx-03.svg" height="22" align="absmiddle" alt="" />&nbsp; Systems</h2>
 
-Systems I have designed and built, across payments, real time, commerce, education, ERP, and infrastructure. Each one links to its full case study on my [portfolio](https://islam-abdelkarim.vercel.app/projects).
+One system from each domain I have worked in. Each links to its case study, and all 16 projects are on my [portfolio](https://islam-abdelkarim.vercel.app/projects).
 
 <table>
   <tr>
@@ -77,7 +77,7 @@ Systems I have designed and built, across payments, real time, commerce, educati
   </tr>
 </table>
 
-**More systems, by domain**
+**One from each other domain**
 
 <table>
   <tr>
@@ -102,12 +102,6 @@ Systems I have designed and built, across payments, real time, commerce, educati
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://islam-abdelkarim.vercel.app/projects/itashteeb-marketplace"><b>iTashteeb</b></a><br>
-      <sub>Construction marketplace</sub>
-      <p>Multi-tenant SaaS marketplace connecting clients with engineering firms and finishing vendors. Contributed new catalog and vendor-profile modules.</p>
-      <code>Laravel</code> <code>MySQL</code> <code>Redis</code> <code>WebSockets</code>
-    </td>
-    <td width="33%" valign="top">
       <a href="https://islam-abdelkarim.vercel.app/projects/suzita-ecommerce-platform-apis"><b>Suzita</b></a><br>
       <sub>E-commerce</sub>
       <p>Full-stack e-commerce platform with REST APIs, Filament admin dashboard, and responsive Vue.js frontend.</p>
@@ -119,20 +113,6 @@ Systems I have designed and built, across payments, real time, commerce, educati
       <p>Microservices-based short-video social platform with live streaming, payments, notifications, and AWS media delivery.</p>
       <code>Spring&nbsp;Boot</code> <code>Laravel</code> <code>AWS</code> <code>WebRTC</code>
     </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://islam-abdelkarim.vercel.app/projects/reo-manga"><b>Reo Manga</b></a><br>
-      <sub>Content platform</sub>
-      <p>High-performance content platform with React, Redis caching, AWS storage, SEO, and AI-assisted moderation.</p>
-      <code>Laravel</code> <code>React</code> <code>Redis</code> <code>AWS</code>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://islam-abdelkarim.vercel.app/projects/elevator-maintenance-dispatching-platform"><b>Elevator Maintenance</b></a><br>
-      <sub>Field service · graduation project (A+)</sub>
-      <p>Graduation project (Grade A+) for elevator maintenance, technician dispatching, service requests, and preventative scheduling.</p>
-      <code>Laravel</code> <code>MySQL</code> <code>REST&nbsp;APIs</code> <code>Filament</code>
-    </td>
     <td width="33%" valign="top">
       <a href="https://islam-abdelkarim.vercel.app/projects/stc-misr"><b>STC Misr</b></a><br>
       <sub>Mobile app</sub>
@@ -140,27 +120,11 @@ Systems I have designed and built, across payments, real time, commerce, educati
       <code>Flutter</code> <code>Dart</code> <code>REST&nbsp;APIs</code>
     </td>
   </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://islam-abdelkarim.vercel.app/projects/binobaid-quran-system"><b>Binobaid Quran System</b></a><br>
-      <sub>Education</sub>
-      <p>Quran learning and communication management platform with operational dashboards and messaging integrations.</p>
-      <code>Laravel</code> <code>PHP</code> <code>MySQL</code> <code>WhatsApp&nbsp;API</code>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://islam-abdelkarim.vercel.app/projects/sakanihub"><b>SakaniHub</b></a><br>
-      <sub>PropTech</sub>
-      <p>Property and housing platform for listings, discovery, and real-estate workflows.</p>
-      <code>Laravel</code> <code>Livewire</code> <code>MySQL</code> <code>Tailwind&nbsp;CSS</code>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://islam-abdelkarim.vercel.app/projects/omnilab"><b>OmniLab</b></a><br>
-      <sub>Product and AI</sub>
-      <p>Modern product and AI-focused platform with responsive landing pages and content sections.</p>
-      <code>Laravel</code> <code>JavaScript</code> <code>Tailwind&nbsp;CSS</code> <code>AI</code>
-    </td>
-  </tr>
 </table>
+
+<p align="center">
+  <a href="https://islam-abdelkarim.vercel.app/projects"><img src="assets/link-projects.svg" height="38" alt="See all 16 projects on the portfolio" /></a>
+</p>
 
 <h2><img src="assets/idx-04.svg" height="22" align="absmiddle" alt="" />&nbsp; Experience</h2>
 
