@@ -11,7 +11,6 @@
   <a href="https://islam-abdelkarim.vercel.app"><img src="assets/link-portfolio.svg" height="38" alt="Portfolio" /></a>
   <a href="mailto:islamabdelkarimpro@gmail.com"><img src="assets/link-email.svg" height="38" alt="Email" /></a>
   <a href="https://eg.linkedin.com/in/islam-abdelkarem/"><img src="assets/link-linkedin.svg" height="38" alt="LinkedIn" /></a>
-  <a href="https://github.com/islamV?tab=repositories"><img src="assets/link-github.svg" height="38" alt="GitHub repositories" /></a>
   <a href="https://wa.me/201102305188"><img src="assets/link-whatsapp.svg" height="38" alt="WhatsApp" /></a>
 </p>
 
@@ -43,12 +42,12 @@ I design and build backend systems end to end, from the architecture on the whit
 
 <h2><img src="assets/idx-03.svg" height="22" align="absmiddle" alt="" />&nbsp; Systems</h2>
 
-A few of the systems I have designed and built. The full list, with details, is on my [portfolio](https://islam-abdelkarim.vercel.app/projects), and more code is in my [repositories](https://github.com/islamV?tab=repositories).
+One system from each domain I have worked in. Each links to its case study, and all 16 projects are on my [portfolio](https://islam-abdelkarim.vercel.app/projects).
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <b>FastPay</b><br>
+      <a href="https://islam-abdelkarim.vercel.app/projects/fastpay-payment-platform-api"><b>FastPay</b></a><br>
       <sub>Payment platform</sub>
       <ul>
         <li>Multi-tenant architecture</li>
@@ -58,7 +57,7 @@ A few of the systems I have designed and built. The full list, with details, is 
       </ul>
     </td>
     <td width="33%" valign="top">
-      <b>Auction System</b><br>
+      <a href="https://islam-abdelkarim.vercel.app/projects/mzaodin-auction-marketplace"><b>Auction System</b></a><br>
       <sub>Live bidding</sub>
       <ul>
         <li>Live bidding over WebSockets</li>
@@ -67,7 +66,7 @@ A few of the systems I have designed and built. The full list, with details, is 
       </ul>
     </td>
     <td width="33%" valign="top">
-      <b>ISP Platform</b><br>
+      <a href="https://islam-abdelkarim.vercel.app/projects/star-misr-pro"><b>ISP Platform</b></a><br>
       <sub>Network billing</sub>
       <ul>
         <li>MikroTik and FreeRADIUS integration</li>
@@ -77,6 +76,55 @@ A few of the systems I have designed and built. The full list, with details, is 
     </td>
   </tr>
 </table>
+
+**One from each other domain**
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://islam-abdelkarim.vercel.app/projects/employer-magazine-recruitment-platform"><b>Employer Magazine</b></a><br>
+      <sub>Recruitment</sub>
+      <p>Bilingual recruitment marketplace API for companies, job seekers and freelancers, with Elasticsearch search, AI CV tools and a queued candidate-matching engine.</p>
+      <code>Laravel</code> <code>Elasticsearch</code> <code>Redis</code> <code>MySQL</code>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://islam-abdelkarim.vercel.app/projects/etalemai-learning-platform"><b>Etalemai</b></a><br>
+      <sub>E-learning</sub>
+      <p>Arabic/English online-learning platform API with Kashier checkout, a double-entry ledger, community and a real-time messenger.</p>
+      <code>Laravel</code> <code>MySQL</code> <code>Redis</code> <code>WebSockets</code>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://islam-abdelkarim.vercel.app/projects/mh-group-accounting-erp"><b>MH Group ERP</b></a><br>
+      <sub>Accounting ERP</sub>
+      <p>Office management ERP for an Egyptian accounting and tax firm: clients, billing, treasury, HR and payroll, tax returns and Arabic PDF reports.</p>
+      <code>Laravel</code> <code>MySQL</code> <code>React</code> <code>TypeScript</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://islam-abdelkarim.vercel.app/projects/suzita-ecommerce-platform-apis"><b>Suzita</b></a><br>
+      <sub>E-commerce</sub>
+      <p>Full-stack e-commerce platform with REST APIs, Filament admin dashboard, and responsive Vue.js frontend.</p>
+      <code>Laravel</code> <code>Filament</code> <code>Vue.js</code> <code>REST&nbsp;APIs</code>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://islam-abdelkarim.vercel.app/projects/sandenk"><b>Sandenk</b></a><br>
+      <sub>Social video and live streaming</sub>
+      <p>Microservices-based short-video social platform with live streaming, payments, notifications, and AWS media delivery.</p>
+      <code>Spring&nbsp;Boot</code> <code>Laravel</code> <code>AWS</code> <code>WebRTC</code>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://islam-abdelkarim.vercel.app/projects/stc-misr"><b>STC Misr</b></a><br>
+      <sub>Mobile app</sub>
+      <p>Flutter mobile application for STC Misr services and subscriber operations.</p>
+      <code>Flutter</code> <code>Dart</code> <code>REST&nbsp;APIs</code>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://islam-abdelkarim.vercel.app/projects"><img src="assets/link-projects.svg" height="38" alt="See all 16 projects on the portfolio" /></a>
+</p>
 
 <h2><img src="assets/idx-04.svg" height="22" align="absmiddle" alt="" />&nbsp; Experience</h2>
 
@@ -112,6 +160,6 @@ A few of the systems I have designed and built. The full list, with details, is 
 
 Open to senior backend roles in system design and architecture, real-time systems, fintech and payment infrastructure, and high-scale SaaS platforms.
 
-[Portfolio](https://islam-abdelkarim.vercel.app) · [Email](mailto:islamabdelkarimpro@gmail.com) · [LinkedIn](https://eg.linkedin.com/in/islam-abdelkarem/) ([العربية](https://eg.linkedin.com/in/islam-abdelkarem/ar)) · [GitHub](https://github.com/islamV) · [WhatsApp](https://wa.me/201102305188) · [Résumé](https://islam-abdelkarim.vercel.app/resume/Islam_Abdelkarim_CV.pdf)
+[Portfolio](https://islam-abdelkarim.vercel.app) · [Email](mailto:islamabdelkarimpro@gmail.com) · [LinkedIn](https://eg.linkedin.com/in/islam-abdelkarem/) ([العربية](https://eg.linkedin.com/in/islam-abdelkarem/ar)) · [WhatsApp](https://wa.me/201102305188) · [Résumé](https://islam-abdelkarim.vercel.app/resume/Islam_Abdelkarim_CV.pdf)
 
 <img src="assets/footer.svg" width="100%" alt="Let's build something that scales. Open to senior backend roles." />
