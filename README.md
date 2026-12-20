@@ -79,6 +79,12 @@ A few of the systems I have designed and built. More are in my [repositories](ht
 
 <h2><img src="assets/idx-04.svg" height="22" align="absmiddle" alt="" />&nbsp; Experience</h2>
 
+**Backend Engineer · e-RAMO For Digital Solutions** <sub>&nbsp;2026 – Present</sub>
+
+- Built a recruitment API as 24 Laravel modules, with Elasticsearch search and credit billing
+- Designed and led an e-learning API with a double-entry ledger and a real-time messenger, backed by 3,200+ automated tests
+- Built an accounting ERP backend with 270+ documented API endpoints, replacing a legacy system
+
 **Backend Engineer · Mzaodin** <sub>&nbsp;2024 – 2025</sub>
 
 - Designed scalable APIs and real-time systems
@@ -105,6 +111,6 @@ A few of the systems I have designed and built. More are in my [repositories](ht
 
 Open to senior backend roles in system design and architecture, real-time systems, fintech and payment infrastructure, and high-scale SaaS platforms.
 
-[Email](mailto:islamabdelkarimpro@gmail.com) · [LinkedIn](https://linkedin.com/in/islamV) · [GitHub](https://github.com/islamV) · [WhatsApp](https://wa.me/201102305188)
+[Email](mailto:islamabdelkarimpro@gmail.com) · [LinkedIn](https://linkedin.com/in/islamV) · [GitHub](https://github.com/islamV) · [WhatsApp](https://wa.me/201102305188) · [Résumé](https://islam-abdelkarim.vercel.app/resume/Islam_Abdelkarim_CV.pdf)
 
 <img src="assets/footer.svg" width="100%" alt="Let's build something that scales. Open to senior backend roles." />
