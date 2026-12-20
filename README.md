@@ -8,6 +8,7 @@
 </p>
 
 <p>
+  <a href="https://islam-abdelkarim.vercel.app"><img src="assets/link-portfolio.svg" height="38" alt="Portfolio" /></a>
   <a href="mailto:islamabdelkarimpro@gmail.com"><img src="assets/link-email.svg" height="38" alt="Email" /></a>
   <a href="https://linkedin.com/in/islamV"><img src="assets/link-linkedin.svg" height="38" alt="LinkedIn" /></a>
   <a href="https://github.com/islamV?tab=repositories"><img src="assets/link-github.svg" height="38" alt="GitHub repositories" /></a>
@@ -42,7 +43,7 @@ I design and build backend systems end to end, from the architecture on the whit
 
 <h2><img src="assets/idx-03.svg" height="22" align="absmiddle" alt="" />&nbsp; Systems</h2>
 
-A few of the systems I have designed and built. More are in my [repositories](https://github.com/islamV?tab=repositories).
+A few of the systems I have designed and built. The full list, with details, is on my [portfolio](https://islam-abdelkarim.vercel.app/projects), and more code is in my [repositories](https://github.com/islamV?tab=repositories).
 
 <table>
   <tr>
@@ -111,6 +112,6 @@ A few of the systems I have designed and built. More are in my [repositories](ht
 
 Open to senior backend roles in system design and architecture, real-time systems, fintech and payment infrastructure, and high-scale SaaS platforms.
 
-[Email](mailto:islamabdelkarimpro@gmail.com) · [LinkedIn](https://linkedin.com/in/islamV) · [GitHub](https://github.com/islamV) · [WhatsApp](https://wa.me/201102305188) · [Résumé](https://islam-abdelkarim.vercel.app/resume/Islam_Abdelkarim_CV.pdf)
+[Portfolio](https://islam-abdelkarim.vercel.app) · [Email](mailto:islamabdelkarimpro@gmail.com) · [LinkedIn](https://linkedin.com/in/islamV) · [GitHub](https://github.com/islamV) · [WhatsApp](https://wa.me/201102305188) · [Résumé](https://islam-abdelkarim.vercel.app/resume/Islam_Abdelkarim_CV.pdf)
 
 <img src="assets/footer.svg" width="100%" alt="Let's build something that scales. Open to senior backend roles." />
