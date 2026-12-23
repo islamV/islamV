@@ -13,19 +13,21 @@ import sys
 import xml.dom.minidom
 from pathlib import Path
 
-BG0, BG1, LINE = "#04060b", "#0a1322", "#16233a"
-ICE, ICE_DIM, AMBER, MUTED = "#6ee7ff", "#2b6b82", "#ffb000", "#7f93ad"
+BG0, BG1, LINE = "#f7f9fc", "#e3eaf3", "#d2dbe6"
+PANEL = "#f7f9fc"
+# Same palette as the portfolio (app/globals.css there): one neutral scale, one blue.
+ACCENT, ACCENT_SOFT, ACCENT_INK, MUTED = "#2563eb", "#9db4e8", "#1d4ed8", "#56667b"
 MONO = ("ui-monospace,'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,"
         "Consolas,'DejaVu Sans Mono',monospace")
 
 # github_dark colour -> README palette
 RECOLOUR = {
-    "#0d1117": BG1,
+    "#0d1117": PANEL,
     "#2e343b": LINE,
-    "#0366d6": ICE,
-    "#77909c": "#8fa3bd",
-    "#8b949e": "#3d8ba6",
-    "#40c463": ICE,
+    "#0366d6": ACCENT,
+    "#77909c": "#334155",
+    "#8b949e": MUTED,
+    "#40c463": ACCENT,
 }
 
 W, PAD, GAP = 1000, 30, 20
@@ -69,14 +71,14 @@ def reskin_card(inner: str, name: str, title: str | None) -> str:
     # Card background: translucent tile with a hairline border.
     inner, n = re.subn(
         r'(<rect x="1" y="1") rx="5" ry="5"([^>]*?) fill="[^"]*"',
-        rf'\1 rx="10" ry="10"\2 fill="{BG1}" fill-opacity=".6"', inner, count=1)
+        rf'\1 rx="10" ry="10"\2 fill="{PANEL}" fill-opacity=".85"', inner, count=1)
     if not n:
         warn(f"{name}: background not restyled; upstream markup may have changed")
 
     def restyle(m: re.Match[str]) -> str:
         text = (title or m.group(4)).upper()
         style = (f"font-family:{MONO};font-size:12.5px;font-weight:600;"
-                 f"letter-spacing:2.2px;fill:{ICE}")
+                 f"letter-spacing:2.2px;fill:{ACCENT_INK}")
         return f"{m.group(1)}{style}{m.group(3)}{text}{m.group(5)}"
 
     inner, n = TITLE_RE.subn(restyle, inner, count=1)
@@ -89,7 +91,7 @@ def brackets(w: float, h: float, inset: int = 14, arm: int = 14) -> str:
     i, a = inset, arm
     return (f'<path d="M{i} {i + a}V{i}h{a}M{w - i - a} {i}h{a}v{a}'
             f'M{w - i} {h - i - a}v{a}h{-a}M{i + a} {h - i}h{-a}v{-a}" '
-            f'fill="none" stroke="{ICE}" stroke-width="1.5" opacity=".8"/>')
+            f'fill="none" stroke="{ACCENT}" stroke-width="1.5" opacity=".8"/>')
 
 
 def build(cards_dir: Path, snake_path: Path, user: str) -> str:
@@ -130,30 +132,30 @@ def build(cards_dir: Path, snake_path: Path, user: str) -> str:
 <desc id="tm-d">Contributions over the last year, statistics, top languages by commit and by repository, commits by hour of day, and a snake travelling across the contribution graph.</desc>
 <defs>
 <linearGradient id="tm-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{BG0}"/><stop offset="1" stop-color="{BG1}"/></linearGradient>
-<radialGradient id="tm-halo" cx="{W // 2}" cy="0" r="620" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="{ICE}" stop-opacity=".10"/><stop offset="1" stop-color="{ICE}" stop-opacity="0"/></radialGradient>
-<pattern id="tm-dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r=".9" fill="{ICE}" opacity=".14"/></pattern>
-<clipPath id="tm-clip"><rect width="{W}" height="{height}" rx="16"/></clipPath>
+<radialGradient id="tm-halo" cx="{W // 2}" cy="0" r="620" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="{ACCENT}" stop-opacity=".10"/><stop offset="1" stop-color="{ACCENT}" stop-opacity="0"/></radialGradient>
+<pattern id="tm-grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="{ACCENT}" stroke-opacity=".08"/></pattern>
+<clipPath id="tm-clip"><rect width="{W}" height="{height}" rx="20"/></clipPath>
 </defs>
 <style>
 .gpsc-root *{{font-family:'Segoe UI',Ubuntu,"Helvetica Neue",sans-serif}}
 .tm-micro{{font-family:{MONO};font-size:10.5px;letter-spacing:2px;fill:{MUTED}}}
-.tm-amber{{fill:{AMBER}}}
+.tm-accent{{fill:{ACCENT_INK}}}
 .tm-blink{{animation:tm-blink 2.4s ease-in-out infinite}}
 @keyframes tm-blink{{0%,100%{{opacity:1}}50%{{opacity:.25}}}}
 @media (prefers-reduced-motion:reduce){{.tm-blink{{animation:none}}}}
 </style>
 <g clip-path="url(#tm-clip)">
 <rect width="{W}" height="{height}" fill="url(#tm-bg)"/>
-<rect width="{W}" height="{height}" fill="url(#tm-dots)"/>
+<rect width="{W}" height="{height}" fill="url(#tm-grid)"/>
 <rect width="{W}" height="{height}" fill="url(#tm-halo)"/>
 </g>
-<rect x=".5" y=".5" width="{W - 1}" height="{height - 1}" rx="15.5" fill="none" stroke="{LINE}"/>
+<rect x=".5" y=".5" width="{W - 1}" height="{height - 1}" rx="19.5" fill="none" stroke="{LINE}"/>
 {brackets(W, height)}
-<text class="tm-micro" x="{PAD + 10}" y="46">TELEMETRY <tspan fill="{ICE_DIM}">//</tspan> GITHUB.SYS</text>
-<circle class="tm-blink" cx="{W - PAD - 13}" cy="42" r="3" fill="{AMBER}"/>
-<text class="tm-micro tm-amber" x="{W - PAD - 26}" y="46" text-anchor="end">AUTO-REFRESH 12H</text>
+<text class="tm-micro" x="{PAD + 10}" y="46">TELEMETRY <tspan fill="{ACCENT_SOFT}">//</tspan> GITHUB.SYS</text>
+<circle class="tm-blink" cx="{W - PAD - 13}" cy="42" r="3" fill="{ACCENT_INK}"/>
+<text class="tm-micro tm-accent" x="{W - PAD - 26}" y="46" text-anchor="end">AUTO-REFRESH 12H</text>
 {cards}
-<text class="tm-micro" x="{PAD + 10}" y="{label_y}">CONTRIBUTION GRID <tspan fill="{ICE_DIM}">//</tspan> TRAVERSAL</text>
+<text class="tm-micro" x="{PAD + 10}" y="{label_y}">CONTRIBUTION GRID <tspan fill="{ACCENT_SOFT}">//</tspan> TRAVERSAL</text>
 <path d="M{PAD + 290} {label_y - 4}H{W - PAD - 10}" stroke="{LINE}"/>
 <svg x="{PAD}" y="{snake_y}" width="{snake_w}" height="{snake_h:g}" viewBox="{sx:g} {sy:g} {sw:g} {sh:g}">{snake}</svg>
 </svg>

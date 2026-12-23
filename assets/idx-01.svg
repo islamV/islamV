@@ -1,5 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 24" width="44" height="24" role="presentation" aria-hidden="true">
-<rect x=".5" y=".5" width="43" height="23" rx="5" fill="#04060b" stroke="#2b6b82"/>
-<path d="M7 8v8" stroke="#ffb000" stroke-width="2" stroke-linecap="round"/>
-<text x="25.5" y="16.4" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="1" fill="#6ee7ff">01</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 32" width="36" height="32" role="presentation" aria-hidden="true">
+<g stroke="#16233b" stroke-width="1.4" stroke-linejoin="round"><path d="M2 10l16-8.5 16 8.5-16 8.5z" fill="#dbe6fd"/><path d="M2 10l16 8.5v12L2 22z" fill="#f7f9fc"/><path d="M34 10l-16 8.5v12L34 22z" fill="#2563eb"/></g>
+<g font-family="ui-monospace,'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="700" text-anchor="middle"><text transform="matrix(1 .53 0 1 10 23.4)" fill="#1d4ed8">0</text><text transform="matrix(1 -.53 0 1 26 23.4)" fill="#f7f9fc">1</text></g>
 </svg>

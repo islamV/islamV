@@ -50,7 +50,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#ffb000&color_dots=#161f2e,#123448,#1c6079,#2f9fbf,#6ee7ff
+            dist/snake.svg?color_snake=#0f172a&color_dots=#dde6f2,#bcd0fa,#8db0f7,#5586f0,#2563eb
 
       - name: Compose telemetry panel
         env:
@@ -66,8 +66,8 @@ jobs:
         run: |
           test -s dist/snake.svg
           # Colours without a leading "#" are invalid CSS and render as black.
-          grep -q -- '--cs:#ffb000' dist/snake.svg
-          grep -q -- '--c4:#6ee7ff' dist/snake.svg
+          grep -q -- '--cs:#0f172a' dist/snake.svg
+          grep -q -- '--c4:#2563eb' dist/snake.svg
           test -s dist/telemetry.svg
           find dist -type f -name '*.svg' -printf '%8s  %p\n'
 
