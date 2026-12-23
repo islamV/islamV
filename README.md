@@ -88,7 +88,7 @@ One system from each domain I have worked in. Each links to its case study, and 
       <a href="https://islam-abdelkarim.vercel.app/projects/employer-magazine-recruitment-platform"><img src="assets/project-employer-magazine-recruitment-platform.webp" width="100%" alt="Employer Magazine screenshot, tilted in 3D" /></a><br>
       <a href="https://islam-abdelkarim.vercel.app/projects/employer-magazine-recruitment-platform"><b>Employer Magazine</b></a><br>
       <sub>Recruitment</sub><br>
-      <sub>At <a href="https://e-ramo.net/en">e-RAMO</a> · Jul 2026 – Present</sub>
+      <img src="assets/logo-e-ramo.png" height="20" align="absmiddle" alt="" /> <sub>At <a href="https://e-ramo.net/en">e-RAMO</a> · Jul 2026 – Present</sub>
       <p>Bilingual recruitment marketplace API for companies, job seekers and freelancers, with Elasticsearch search, AI CV tools and a queued candidate-matching engine.</p>
       <code>Laravel</code> <code>Elasticsearch</code> <code>Redis</code> <code>MySQL</code>
     </td>
@@ -96,7 +96,7 @@ One system from each domain I have worked in. Each links to its case study, and 
       <a href="https://islam-abdelkarim.vercel.app/projects/etalemai-learning-platform"><img src="assets/project-etalemai-learning-platform.webp" width="100%" alt="Etalemai screenshot, tilted in 3D" /></a><br>
       <a href="https://islam-abdelkarim.vercel.app/projects/etalemai-learning-platform"><b>Etalemai</b></a><br>
       <sub>E-learning</sub><br>
-      <sub>At <a href="https://e-ramo.net/en">e-RAMO</a> · Jul 2026 – Present</sub>
+      <img src="assets/logo-e-ramo.png" height="20" align="absmiddle" alt="" /> <sub>At <a href="https://e-ramo.net/en">e-RAMO</a> · Jul 2026 – Present</sub>
       <p>Arabic/English online-learning platform API with Kashier checkout, a double-entry ledger, community and a real-time messenger.</p>
       <code>Laravel</code> <code>MySQL</code> <code>Redis</code> <code>WebSockets</code>
     </td>
@@ -104,7 +104,7 @@ One system from each domain I have worked in. Each links to its case study, and 
       <a href="https://islam-abdelkarim.vercel.app/projects/mh-group-accounting-erp"><img src="assets/project-mh-group-accounting-erp.webp" width="100%" alt="MH Group ERP screenshot, tilted in 3D" /></a><br>
       <a href="https://islam-abdelkarim.vercel.app/projects/mh-group-accounting-erp"><b>MH Group ERP</b></a><br>
       <sub>Accounting ERP</sub><br>
-      <sub>At <a href="https://e-ramo.net/en">e-RAMO</a> · Jul 2026 – Present</sub>
+      <img src="assets/logo-e-ramo.png" height="20" align="absmiddle" alt="" /> <sub>At <a href="https://e-ramo.net/en">e-RAMO</a> · Jul 2026 – Present</sub>
       <p>Office management ERP for an Egyptian accounting and tax firm: clients, billing, treasury, HR and payroll, tax returns and Arabic PDF reports.</p>
       <code>Laravel</code> <code>MySQL</code> <code>React</code> <code>TypeScript</code>
     </td>
@@ -140,7 +140,7 @@ One system from each domain I have worked in. Each links to its case study, and 
 
 <h2><img src="assets/idx-04.svg" height="28" align="absmiddle" alt="" />&nbsp; Experience</h2>
 
-**Backend Engineer · [e-RAMO For Digital Solutions](https://e-ramo.net/en)** <sub>&nbsp;Jul 2026 – Present</sub>
+<img src="assets/logo-e-ramo.png" height="28" align="absmiddle" alt="" />&nbsp; **Backend Engineer · [e-RAMO For Digital Solutions](https://e-ramo.net/en)** <sub>&nbsp;Jul 2026 – Present</sub>
 
 - Built a recruitment API as 24 Laravel modules, with Elasticsearch search and credit billing
 - Designed and led an e-learning API with a double-entry ledger and a real-time messenger, backed by 3,200+ automated tests
