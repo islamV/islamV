@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 40" width="260" height="40" role="img" aria-label="See all projects on the portfolio">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04060b"/><stop offset="1" stop-color="#0a1322"/></linearGradient></defs>
-<rect x=".5" y=".5" width="259" height="39" rx="8" fill="url(#g)" stroke="#2b6b82"/>
-<g transform="translate(15,11)" fill="none" stroke="#6ee7ff" stroke-width="1.5" stroke-linejoin="round"><rect x="0" y="0" width="7" height="7" rx="1.5"/><rect x="11" y="0" width="7" height="7" rx="1.5"/><rect x="0" y="11" width="7" height="7" rx="1.5"/><rect x="11" y="11" width="7" height="7" rx="1.5"/></g>
-<text x="46" y="24.5" font-family="ui-monospace,'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" font-weight="600" letter-spacing="2.2" fill="#eaf4ff">SEE ALL PROJECTS</text>
-<path d="M236 24l7-7m-5 0h5v5" fill="none" stroke="#ffb000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x=".5" y="4.5" width="259" height="35" rx="17.5" fill="#1e3a8a"/>
+<rect x=".5" y=".5" width="259" height="35" rx="17.5" fill="#2563eb" stroke="#1d4ed8"/>
+<g transform="translate(0,-2)">
+<g transform="translate(15,11)" fill="none" stroke="#f7f9fc" stroke-width="1.5" stroke-linejoin="round"><rect x="0" y="0" width="7" height="7" rx="1.5"/><rect x="11" y="0" width="7" height="7" rx="1.5"/><rect x="0" y="11" width="7" height="7" rx="1.5"/><rect x="11" y="11" width="7" height="7" rx="1.5"/></g>
+<text x="46" y="24.5" font-family="ui-monospace,'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" font-weight="600" letter-spacing="2.2" fill="#f7f9fc">SEE ALL PROJECTS</text>
+<path d="M236 24l7-7m-5 0h5v5" fill="none" stroke="#f7f9fc" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
 </svg>
